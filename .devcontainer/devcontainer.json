@@ -1,0 +1,16 @@
+{
+  "name": "Python 3 with Qwen2.5-VL Model",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "settings": {
+    "python.pythonPath": "/usr/local/bin/python"
+  },
+  "extensions": [
+    "ms-python.python",
+    "ms-vscode.cpptools",
+    "ms-vscode.csharp",
+    "hashicorp.terraform"
+  ],
+  "remoteUser": "vscode"
+}
